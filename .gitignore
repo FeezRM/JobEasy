@@ -1,2 +1,7 @@
 user_profile.json
 .env
+.vscode/
+__pycache__/
+.tmp/
+credentials.json
+token.json

@@ -1,9 +1,8 @@
-python-docx
+gspread
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
 PyPDF2
-requests
-beautifulsoup4
 python-dotenv
-playwright
-tkinter
-tenacity
+requests
 google-generativeai
